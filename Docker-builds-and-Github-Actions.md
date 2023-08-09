@@ -1,0 +1,1 @@
+gamera4-rodan is a package to support [Rodan](https://github.com/ddmal/rodan). It is installed into Rodan as a docker image from [ddmal/gamera4:[tag]](https://hub.docker.com/r/ddmal/gamera4). 
